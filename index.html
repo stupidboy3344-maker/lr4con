@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Food Delivery - Доставка вкусной еды</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+    <div class="container header__container">
+        <a href="#" class="logo">
+            <img src="images/chef_hat.png" width="30" height="30" alt="logo">
+            <span class="logo__text">Foo</span>
+        </a>
+        <nav class="nav">
+            <ul class="nav__list">
+                <li class="nav__item">
+                    <a href="#" class="nav__link">Home</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#" class="nav__link">Menu</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#" class="nav__link">Contact</a>
+                </li>
+                <li class="nav__item">
+                    <a href="#" class="nav__link">Shop</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="search-container">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" class="search-input" placeholder="Search">
+            <div class="search-divider"></div>
+            <a href="#" class="user-actions__cart">
+                <img src="images/shopping_cart.png" width="20" height="20" alt="cart">
+                <span class="user-actions__cart-count">0</span>
+            </a>
+        </div>
+    </div>
+</header>
+    <main>
+        <section class="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Fast</h1>
+                    <h2 class="hero__title2">Food<br>Delivery</h2>
+                    <p class="hero__description">
+                        The best restaurants, the freshest ingredients, and fast delivery. 
+                        Order now and enjoy your favorite dishes!
+                    </p>
+                    <div class="hero__buttons">
+                        <a href="#" class="btn btn--large btn--primary">Order now</a>
+                        <a href="#" class="btn btn--large btn--outline">Watch Video</a>
+                    </div>
+                    <a href="#">
+                        <img src="images/Group 3.png" alt="">
+                    </a>
+                </div>
+                <div class="hero__image">
+                    <img src="images/decor.png" alt="decor">
+                </div>
+            </div>
+        </section>
+
+        <section class="categories">
+            <div class="container">
+                <h2 class="section-title">Выберите категорию</h2>
+                <div class="categories__grid">
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-hamburger"></i>
+                        </div>
+                        <h3 class="category-card__title">Бургеры</h3>
+                        <p class="category-card__count">24 блюда</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-pizza-slice"></i>
+                        </div>
+                        <h3 class="category-card__title">Пицца</h3>
+                        <p class="category-card__count">18 блюд</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-fish"></i>
+                        </div>
+                        <h3 class="category-card__title">Суши</h3>
+                        <p class="category-card__count">12 блюд</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="category-card__title">Салаты</h3>
+                        <p class="category-card__count">15 блюд</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-mug-hot"></i>
+                        </div>
+                        <h3 class="category-card__title">Напитки</h3>
+                        <p class="category-card__count">20 блюд</p>
+                    </div>
+                    <div class="category-card">
+                        <div class="category-card__icon">
+                            <i class="fas fa-ice-cream"></i>
+                        </div>
+                        <h3 class="category-card__title">Десерты</h3>
+                        <p class="category-card__count">14 блюд</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="dishes">
+            <div class="container">
+                <h2 class="section-title">Популярные блюда</h2>
+                <div class="dishes__grid">
+                    <div class="dish-card">
+                        <div class="dish-card__badge">Хит</div>
+                        <img class="images/dish-card__image" src="https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Чизбургер">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Чизбургер Люкс</h3>
+                            <p class="dish-card__description">
+                                Говяжья котлета, сыр чеддер, свежие овощи, соус BBQ
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">450 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-card__badge">Популярное</div>
+                        <img class="images/dish-card__image" src="https://images.pexels.com/photos/2147491/pexels-photo-2147491.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Пицца">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Пицца Пепперони</h3>
+                            <p class="dish-card__description">
+                                Острая пепперони, моцарелла, томатный соус, орегано
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">790 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <img class="images/dish-card__image" src="https://avatars.mds.yandex.net/i?id=53fe979c51368e0f46d72df001f71b66f24547c7-12371956-images-thumbs&n=13" alt="Филадельфия">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Филадельфия</h3>
+                            <p class="dish-card__description">
+                                Лосось, сливочный сыр, огурец, авокадо, икра тобико
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">680 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-card__badge">Скидка</div>
+                        <img class="images/dish-card__image" src="https://avatars.mds.yandex.net/i?id=c272063d13543cc44ba565ddb09ad8d893549ddc-5179194-images-thumbs&n=13" alt="Цезарь">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Цезарь с курицей</h3>
+                            <p class="dish-card__description">
+                                Курица гриль, салат романо, пармезан, соус цезарь, гренки
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">520 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <img class="images/dish-card__image" src="https://images.pexels.com/photos/1279330/pexels-photo-1279330.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Карбонара">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Паста Карбонара</h3>
+                            <p class="dish-card__description">
+                                Спагетти, бекон, сливочный соус, пармезан, яйцо
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">590 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dish-card">
+                        <div class="dish-card__badge">Новинка</div>
+                        <img class="images/dish-card__image" src="https://images.pexels.com/photos/1055272/pexels-photo-1055272.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Десерт">
+                        <div class="dish-card__content">
+                            <h3 class="dish-card__title">Десерты</h3>
+                            <p class="dish-card__description">
+                                Сладчайшие капкейки с нежным кремом-чиз на шапке
+                            </p>
+                            <div class="dish-card__footer">
+                                <span class="dish-card__price">650 ₽</span>
+                                <a href="#" class="btn btn--small btn--primary">В корзину</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="dishes__view-all">
+                    <a href="#" class="btn btn--outline btn--large">Смотреть все блюда</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="features">
+            <div class="container">
+                <div class="features__grid">
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h3 class="feature-card__title">Быстрая доставка</h3>
+                        <p class="feature-card__description">
+                            Доставим заказ за 30 минут или вернем деньги
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <h3 class="feature-card__title">Свежие продукты</h3>
+                        <p class="feature-card__description">
+                            Используем только качественные ингредиенты
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-tag"></i>
+                        </div>
+                        <h3 class="feature-card__title">Акции и скидки</h3>
+                        <p class="feature-card__description">
+                            До -30% на первый заказ и постоянные скидки
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-card__icon">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                        <h3 class="feature-card__title">Поддержка 24/7</h3>
+                        <p class="feature-card__description">
+                            Круглосуточно отвечаем на вопросы
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works">
+            <div class="container">
+                <h2 class="section-title">Как это работает</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step__number">1</div>
+                        <div class="step__icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3 class="step__title">Выберите блюдо</h3>
+                        <p class="step__description">Выберите любимые блюда из меню</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">2</div>
+                        <div class="step__icon">
+                            <i class="fas fa-credit-card"></i>
+                        </div>
+                        <h3 class="step__title">Оплатите онлайн</h3>
+                        <p class="step__description">Безопасная оплата картой или онлайн</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">3</div>
+                        <div class="step__icon">
+                            <i class="fas fa-motorcycle"></i>
+                        </div>
+                        <h3 class="step__title">Получите заказ</h3>
+                        <p class="step__description">Курьер доставит еду за 30 минут</p>
+                    </div>
+                    <div class="step">
+                        <div class="step__number">4</div>
+                        <div class="step__icon">
+                            <i class="fas fa-smile"></i>
+                        </div>
+                        <h3 class="step__title">Наслаждайтесь</h3>
+                        <p class="step__description">Приятного аппетита!</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <div class="footer__logo">
+                        <i class="fas fa-utensils"></i>
+                        <span>FoodieDash</span>
+                    </div>
+                    <p class="footer__description">
+                        Доставка вкусной еды из лучших ресторанов. 
+                        Заботимся о вашем времени и вкусе.
+                    </p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-vk"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Навигация</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">Главная</a></li>
+                        <li><a href="#">Меню</a></li>
+                        <li><a href="#">Акции</a></li>
+                        <li><a href="#">Доставка</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Информация</h4>
+                    <ul class="footer__links">
+                        <li><a href="#">О нас</a></li>
+                        <li><a href="#">Вакансии</a></li>
+                        <li><a href="#">Политика конфиденциальности</a></li>
+                        <li><a href="#">Пользовательское соглашение</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul class="footer__contacts">
+                        <li><i class="fas fa-phone-alt"></i> +7 (950)-930-88-08</li>
+                        <li><i class="fas fa-envelope"></i> hello@foodiedash.ru</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Уфа, ул. Торопыжкина, 67</li>
+                        <li><i class="fas fa-clock"></i> Ежедневно 9:00 - 23:00</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 FoodieDash. Все права защищены. Доставка еды по Уфе</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
